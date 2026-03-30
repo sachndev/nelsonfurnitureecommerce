@@ -1,0 +1,34 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap');
+
+@theme {
+  --font-sans: "Rubik", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-primary: #ff6321;
+  --color-dark: #222222;
+  --color-muted: #666666;
+  --color-light: #f8f8f8;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-muted bg-white;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-dark font-bold;
+  }
+}
+
+.container {
+  @apply max-w-[1200px] mx-auto px-4;
+}
+
+.btn-primary {
+  @apply bg-primary text-white px-8 py-3 rounded-none uppercase text-sm font-medium tracking-wider transition-all hover:bg-dark;
+}
+
+.section-padding {
+  @apply py-20;
+}
